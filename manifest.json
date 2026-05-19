@@ -1,0 +1,10 @@
+{
+  "name": "Fast Reader",
+  "description": "Base Level Extension",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "fast_reader.html",
+    "default_icon": "fast_reader.png"
+  }
+}
